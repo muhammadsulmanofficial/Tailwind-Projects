@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+
+.box {
+    @apply text-white m-4 flex justify-center items-center;
+}

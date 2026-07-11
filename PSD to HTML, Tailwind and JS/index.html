@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banking Website</title>
+    <link rel="stylesheet" href="./src/output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body class="bg-primary text-white tracking-wider">
+    <header class="sticky top-0 z-50">
+        <nav class="w-[90%] mx-auto flex justify-between items-center">
+            <div class="py-5 text-secondary font-bold text-3xl">
+                <a href="#home"><span class="text-white">Light</span>Code.</a>
+            </div>
+            <div>
+                <ul class="hidden lg:flex items-center space-x-6">
+                    <li><a href="#home" class="hover:text-secondary ease-in duration-200">Home</a></li>
+                    <li><a href="#features" class="hover:text-secondary ease-in duration-200">Features</a></li>
+                    <li><a href="#testimonial" class="hover:text-secondary ease-in duration-200">Testimonial</a></li>
+                    <li><a href="#pricing" class="hover:text-secondary ease-in duration-200">Pricing</a></li>
+                    <li><a href="#blog" class="hover:text-secondary ease-in duration-200">Blog</a></li>
+                    <li><a href="#contact" class="hover:text-secondary ease-in duration-200">Contact</a></li>
+
+                    <li><Button class="bg-secondary px-9 py-3 rounded-md capitalize font-bold hover:opacity-80 ease-in duration-200">free trial</Button></li>
+                </ul>
+            </div>
+
+            <!-- Mobile Screen -->
+            <div id="hamburger" class="lg:hidden cursor-pointer z-50">
+                <i class="fa-solid fa-bars" style="color: rgb(255, 255, 255);"></i>
+            </div>
+
+            <div id="menu" class="hidden bg-primary-dark h-screen absolute z-40 inset-0">
+                <ul class="h-full flex flex-col items-center justify-center space-y-8">
+                    <li><a class="hLink" href="#home" class="hover:text-secondary ease-in duration-200">Home</a></li>
+                    <li><a class="hLink" href="#features" class="hover:text-secondary ease-in duration-200">Features</a></li>
+                    <li><a class="hLink" href="#testimonial" class="hover:text-secondary ease-in duration-200">Testimonial</a></li>
+                    <li><a class="hLink" href="#pricing" class="hover:text-secondary ease-in duration-200">Pricing</a></li>
+                    <li><a class="hLink" href="#blog" class="hover:text-secondary ease-in duration-200">Blog</a></li>
+                    <li><a class="hLink" href="#contact" class="hover:text-secondary ease-in duration-200">Contact</a></li>
+
+                    <li><Button class="btn">free trial</Button></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="min-h-screen[calc(100vh-80px)] relative">
+            <div class="blob1"></div>
+            <div class="blob2"></div>
+            <div class="w-[90%] py-2 mx-auto">
+                <div class="flex flex-col items-center pt-3 md:flex-row">
+                    <div class="text-center mb-10 md:text-left md:w-1/2 md:pr-10">
+                        <h1 class="title mb-4">Awesome App for Your Financial.</h1>
+                        <p class="leading-relaxed mb-5">This should be used to tell a story and let your users knows a little more about app and it's use. How can benfit them.</p>
+                        <Button class="btn">Download App</Button>
+                    </div>
+                    <div class="md:w-1/2">
+                        <img src="./img/hero4.png" class="w-[550px]" alt="main-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="bg-primary-light">
+            <div class="w-[90%] mx-auto py-20">
+                <div class="text-center mx-auto mb-20 md:w-1/2">
+                    <h4 class="font-bold text-secondary mb-4">Our Feature</h4>
+                    <h1 class="title">Easy To Manage Your All Payments By Our App.</h1>
+                </div>
+
+                <div class="grid lg:grid-cols-3 md:grid-cols-2 sm:px-6 gap-12 lg:gap-8 px-4 lg:px-8">
+                    <!-- Card No 1 -->
+                     <div class="border-2 border-solid border-gray text-center py-20 px-5 rounded-2xl cursor-pointer hover:bg-primary-dark ease-in duration-200">
+                        <div class="bg-secondary inline-block rounded-2xl py-5 px-6"> 
+                            <i class="fa-solid fa-calendar-days text-4xl"></i>
+                        </div>
+                        <h1 class="text-xl font-bold py-4">Expense Trackering</h1>
+                        <p class="leading-relaxed">We use an application designed a testing gnose to keep away</p>
+                     </div>
+
+                    <!-- Card No 2 -->
+                     <div class="border-2 border-solid border-gray text-center py-20 px-5 rounded-2xl cursor-pointer hover:bg-primary-dark ease-in duration-200">
+                        <div class="bg-secondary inline-block rounded-2xl py-5 px-6"> 
+                            <i class="fa-solid fa-chart-column text-4xl"></i>
+                        </div>
+                        <h1 class="text-xl font-bold py-4">Finance Snapshot</h1>
+                        <p class="leading-relaxed">We use an application designed a testing gnose to keep away</p>
+                     </div>
+
+
+                    <!-- Card No 3 -->
+                     <div class="border-2 border-solid border-gray text-center py-20 px-5 rounded-2xl cursor-pointer hover:bg-primary-dark ease-in duration-200">
+                        <div class="bg-secondary inline-block rounded-2xl py-5 px-6"> 
+                            <i class="fa-solid fa-phone text-4xl"></i>
+                        </div>
+                        <h1 class="text-xl font-bold py-4">Support 24/24</h1>
+                        <p class="leading-relaxed">We use an application designed a testing gnose to keep away</p>
+                     </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="saving-money">
+                <div class="w-[90%] mx-auto py-20 relative">
+                    <div class="blob1"></div>
+                    <div class="blob2"></div>
+                    <div class="flex flex-col items-center justify-between md:flex-row">
+                        <div class="mb-12 md:w-1/2">
+                            <img src="./img/hero3.png" alt="">
+                        </div>
+                        <div class="text-center md:text-left md:w-1/2 md:ml-20">
+                            <h4 class="font-bold text-secondary mb-4">Saving Money</h4>
+                            <h1 class="title mb-4">Best Financial App To Save Your Money</h1>
+                            <p class="leading-relaxed mb-10">Best financing app ever in the world. Easy to use and very user friendly for mobile banking. You can control your card easily and send money someone just one click.</p>
+                            <button class="btn">Read More</button>
+                        </div>
+                    </div>
+                </div>
+        </section>
+
+
+        <section id="how-it-works" class="bg-primary-light">
+            <div class="w-[90%] mx-auto py-20">
+                <div class="text-center mx-auto mb-20 md:w-1/2">
+                    <h4 class="font-bold text-secondary mb-4">How It Works</h4>
+                    <h1 class="title">Grow Up Your Money Saving.</h1>
+                </div>
+
+                <div class="flex flex-col items-center justify-between md:flex-row space-y-6 md:space-y-0 md:space-x-6">
+                    <!-- Card 1 -->
+                    <div class="cursor-pointer text-center">
+                        <div class="relative bg-primary-dark inline-block px-6 py-3 rounded-lg cursor-pointer hover:bg-secondary ease-in duration-200">
+                            <p class="text-6xl lg:after:content-[''] lg:after:flex lg:after:bg-[url('../img/line.png')] lg:after:absolute lg:after:top-4 lg:after:left-32 2xl:after:left-52 lg:after:bg-no-repeat lg:after:h-7 lg:after:w-52">1</p>
+                        </div>
+                         <h1 class="text-xl font-bold py-4">Support 24/24</h1>
+                         <p class="leading-relaxed">We use an application designed a testing gnose to keep away</p>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="cursor-pointer text-center">
+                        <div class="relative inline-block px-6 py-3 rounded-lg cursor-pointer bg-secondary">
+                            <p class="text-6xl lg:after:content-[''] lg:after:flex lg:after:top-4 lg:after:bg-[url('../img/line-bottom.png')] lg:after:absolute lg:after:left-32 2xl:after:left-52 lg:after:bg-no-repeat lg:after:h-7 lg:after:w-52">2</p>
+                        </div>
+                         <h1 class="text-xl font-bold py-4">Easy to Use</h1>
+                         <p class="leading-relaxed">Our application is designed to be user-friendly and easy to navigate</p>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="cursor-pointer text-center">
+                        <div class="relative bg-primary-dark inline-block px-6 py-3 rounded-lg cursor-pointer hover:bg-secondary ease-in duration-200">
+                            <p class="text-6xl">3</p>
+                        </div>
+                         <h1 class="text-xl font-bold py-4">Fast Results</h1>
+                         <p class="leading-relaxed">We use an application designed a testing gnose to keep away</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+        <section id="testmonial">
+            <div class="w-[90%] mx-auto py-20">
+                <div class="text-center mx-auto mb-20 md:w-1/2">
+                    <h4 class="font-bold text-secondary mb-4">User Review</h4>
+                    <h1 class="title">What Clients Say About Our App After Use It</h1>
+                </div>
+
+                <!-- Review Container -->
+                 <div class="mt-8">
+                    <div class="flex items-center justify-center flex-wrap">
+                        <img src="./img/user1.jpg" onclick="showReview()" class="h-20 w-20 rounded-full p-1 m-3 cursor-pointer user-pic active-pic">
+                        <img src="./img/user2.jpg" onclick="showReview()" class="h-20 w-20 rounded-full p-1 m-3 cursor-pointer user-pic" >
+                        <img src="./img/user3.jpg" onclick="showReview()" class="h-20 w-20 rounded-full p-1 m-3 cursor-pointer user-pic" >
+                        <img src="./img/user4.jpg" onclick="showReview()" class="h-20 w-20 rounded-full p-1 m-3 cursor-pointer user-pic" >
+                        <img src="./img/user5.jpg" onclick="showReview()" class="h-20 w-20 rounded-full p-1 m-3 cursor-pointer user-pic" >
+                    </div>
+
+                    <div class="text-center mx-auto md:w-3/4 mt-3 min-h-[40vh]">
+                        <div class="user-text active-text">
+                            <p class="md:text-2xl italic mb-6">"This app has completely transformed how I manage my tasks. The interface is intuitive and the features are exactly what I needed."</p>
+                            <h4 class="font-bold text-secondary mb-1">John Doe</h4>
+                            <p>IOS Developer</p>
+                        </div>
+                        <div class="user-text">
+                            <p class="md:text-2xl italic mb-6">"This app has completely transformed how I manage my tasks. The interface is intuitive and the features are exactly what I needed."</p>
+                            <h4 class="font-bold text-secondary mb-1">Jane Smith</h4>
+                            <p>Web Designer</p>
+                        </div>
+                        <div class="user-text">
+                            <p class="md:text-2xl italic mb-6">"This app has completely transformed how I manage my tasks. The interface is intuitive and the features are exactly what I needed."</p>
+                            <h4 class="font-bold text-secondary mb-1">Alice Johnson</h4>
+                            <p>Web Developer</p>
+                        </div>
+                        <div class="user-text">
+                            <p class="md:text-2xl italic mb-6">"This app has completely transformed how I manage my tasks. The interface is intuitive and the features are exactly what I needed."</p>
+                            <h4 class="font-bold text-secondary mb-1">Sarah Williams</h4>
+                            <p>Flutter Developer</p>
+                        </div>
+                        <div class="user-text">
+                            <p class="md:text-2xl italic mb-6">"This app has completely transformed how I manage my tasks. The interface is intuitive and the features are exactly what I needed."</p>
+                            <h4 class="font-bold text-secondary mb-1">Michael Brown</h4>
+                            <p>Android Developer</p>
+                        </div>
+                    </div>
+                 </div>
+                 
+            </div>
+        </section>
+        
+        <section id="pricing" class="bg-primary-light">
+            <div class="w-[90%] mx-auto py-20">
+                <div class="text-center mx-auto mb-20 md:w-1/2">
+                    <h4 class="font-bold text-secondary mb-4">Pricing</h4>
+                    <h1 class="title">Grow Up Your Money Saving</h1>
+
+                    <!-- Rounded Switch Button -->
+                    <div class="mt-5 flex items-center justify-center gap-4">
+                        <p>Bill Monthly</p>
+                        <label for="toggleBtn" class="cursor-pointer relative inline-block w-20 h-8 rounded-full">
+                            <input type="checkbox" id="toggleBtn" class="peer opacity-0 w-0 h-0"/>
+                            <span class="absolute inset-0 bg-primary-dark border border-solid border-gray rounded-full duration-300 before:content[''] before:absolute before:size-6 before:bottom-1 before:left-1 before:rounded-full before:bg-white before:duration-300 peer-checked:before:translate-x-12 peer-checked:bg-secondary"></span>
+                        </label>
+
+                        <p>Bill Annually</p>
+                    </div>
+                </div>
+
+                <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+                    <!-- Card 1 -->
+                    <div class="card relative h-auto w-auto">
+                        <!-- Front Side -->
+                        <div id="card_1_front" class="front px-7 py-11 rounded-2xl border-2 border-solid border-gray h-full w-full">
+                            <div class="relative">
+                                <p class="text-6xl font-bold pl-2 before:content-['$'] before:absolute before:top-0 before:left-0 before:text-sm">
+                                    20 <span class="text-sm font-normal tracking-widest">/per month</span>
+                                </p>
+                            </div>
+
+                            <div class="py-10">
+                                <h3 class="text-xl font-bold pb-3">Basic</h3>
+                                <p class="leading-relaxed">For beginners who want to get started with our product.</p>
+                            </div>
+
+                            <ul class="space-y-4 pb-10">
+                                <li>
+                                    <i class="fa-solid fa-bookmark text-secondary"></i>
+                                    <span class="pl-4">Expense Management</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-bookmark text-secondary"></i>
+                                    <span class="pl-4">Card Management</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-bookmark text-gray"></i>
+                                    <span class="pl-4">Instant Statistics</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-bookmark text-gray"></i>
+                                    <span class="pl-4">Bookmark Function</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-bookmark text-gray"></i>
+                                    <span class="pl-4">Accounting System</span>
+                                </li>
+                            </ul>
+                            <button class="card_btn">Get Started</button>
+                        </div>
+
+                        <!-- Back Side -->
+                        <div id="card_1_back" class="back rotate-y-180 px-7 py-11 rounded-2xl border-2 border-solid border-gray h-full w-full absolute top-0 left-0">
+                            <div class="relative">
+                                <p class="text-6xl font-bold pl-2 before:content-['$'] before:absolute before:top-0 before:left-0 before:text-sm">
+                                    120 <span class="text-sm font-normal tracking-widest">/per month</span>
+                                </p>
+                            </div>
+
+                            <div class="py-10">
+                                <h3 class="text-xl font-bold pb-3">Basic</h3>
+                                <p class="leading-relaxed">For users who want more features and better support.</p>
+                            </div>
+
+                            <ul class="space-y-4 pb-10">
+                                <li>
+                                    <i class="fa-solid fa-bookmark text-secondary"></i>
+                                    <span class="pl-4">Expense Management</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-bookmark text-secondary"></i>
+                                    <span class="pl-4">Card Management</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-bookmark text-gray"></i>
+                                    <span class="pl-4">Instant Statistics</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-bookmark text-gray"></i>
+                                    <span class="pl-4">Bookmark Function</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-bookmark text-gray"></i>
+                                    <span class="pl-4">Accounting System</span>
+                                </li>
+                            </ul>
+                            <button class="card_btn">Get Started</button>
+                        </div>
+
+
+                    </div>
+
+
+                    <!-- Card 2 -->
+                    <div class="card relative h-auto w-auto">
+                        <!-- Front Side -->
+                        <div id="card_2_front" class="front px-7 py-11 rounded-2xl border-2 border-solid border-gray h-full w-full">
+                            <div class="relative">
+                                <p class="text-6xl font-bold pl-2 before:content-['$'] before:absolute before:top-0 before:left-0 before:text-sm">
+                                    50 <span class="text-sm font-normal tracking-widest">/per month</span>
+                                </p>
+                            </div>
+
+                            <div class="py-10">
+                                <h3 class="text-xl font-bold pb-3">Standard</h3>
+                                <p class="leading-relaxed">For beginners who want to get started with our product.</p>
+                            </div>
+
+                            <ul class="space-y-4 pb-10">
+                                <li>
+                                    <i class="fa-solid fa-bookmark text-secondary"></i>
+                                    <span class="pl-4">Expense Management</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-bookmark text-secondary"></i>
+                                    <span class="pl-4">Card Management</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-bookmark text-gray"></i>
+                                    <span class="pl-4">Instant Statistics</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-bookmark text-gray"></i>
+                                    <span class="pl-4">Bookmark Function</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-bookmark text-gray"></i>
+                                    <span class="pl-4">Accounting System</span>
+                                </li>
+                            </ul>
+                            <button class="card_btn">Get Started</button>
+                        </div>
+
+                        <!-- Back Side -->
+                        <div id="card_2_back" class="back rotate-y-180 px-7 py-11 rounded-2xl border-2 border-solid border-gray h-full w-full absolute top-0 left-0">
+                            <div class="relative">
+                                <p class="text-6xl font-bold pl-2 before:content-['$'] before:absolute before:top-0 before:left-0 before:text-sm">
+                                    150 <span class="text-sm font-normal tracking-widest">/per month</span>
+                                </p>
+                            </div>
+
+                            <div class="py-10">
+                                <h3 class="text-xl font-bold pb-3">Standard</h3>
+                                <p class="leading-relaxed">For users who want more features and better support.</p>
+                            </div>
+
+                            <ul class="space-y-4 pb-10">
+                                <li>
+                                    <i class="fa-solid fa-bookmark text-secondary"></i>
+                                    <span class="pl-4">Expense Management</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-bookmark text-secondary"></i>
+                                    <span class="pl-4">Card Management</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-bookmark text-gray"></i>
+                                    <span class="pl-4">Instant Statistics</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-bookmark text-gray"></i>
+                                    <span class="pl-4">Bookmark Function</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-bookmark text-gray"></i>
+                                    <span class="pl-4">Accounting System</span>
+                                </li>
+                            </ul>
+                            <button class="card_btn">Get Started</button>
+                        </div>
+
+
+                    </div>
+
+
+
+                    <!-- Card 3 -->
+                    <div class="card relative h-auto w-auto">
+                        <!-- Front Side -->
+                        <div id="card_3_front" class="front px-7 py-11 rounded-2xl border-2 border-solid border-gray h-full w-full">
+                            <div class="relative">
+                                <p class="text-6xl font-bold pl-2 before:content-['$'] before:absolute before:top-0 before:left-0 before:text-sm">
+                                    100 <span class="text-sm font-normal tracking-widest">/per month</span>
+                                </p>
+                            </div>
+
+                            <div class="py-10">
+                                <h3 class="text-xl font-bold pb-3">Basic</h3>
+                                <p class="leading-relaxed">For beginners who want to get started with our product.</p>
+                            </div>
+
+                            <ul class="space-y-4 pb-10">
+                                <li>
+                                    <i class="fa-solid fa-bookmark text-secondary"></i>
+                                    <span class="pl-4">Expense Management</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-bookmark text-secondary"></i>
+                                    <span class="pl-4">Card Management</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-bookmark text-gray"></i>
+                                    <span class="pl-4">Instant Statistics</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-bookmark text-gray"></i>
+                                    <span class="pl-4">Bookmark Function</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-bookmark text-gray"></i>
+                                    <span class="pl-4">Accounting System</span>
+                                </li>
+                            </ul>
+                            <button class="card_btn">Get Started</button>
+                        </div>
+
+                        <!-- Back Side -->
+                        <div id="card_3_back" class="back rotate-y-180 px-7 py-11 rounded-2xl border-2 border-solid border-gray h-full w-full absolute top-0 left-0">
+                            <div class="relative">
+                                <p class="text-6xl font-bold pl-2 before:content-['$'] before:absolute before:top-0 before:left-0 before:text-sm">
+                                    500 <span class="text-sm font-normal tracking-widest">/per month</span>
+                                </p>
+                            </div>
+
+                            <div class="py-10">
+                                <h3 class="text-xl font-bold pb-3">Premium</h3>
+                                <p class="leading-relaxed">For users who want more features and better support.</p>
+                            </div>
+
+                            <ul class="space-y-4 pb-10">
+                                <li>
+                                    <i class="fa-solid fa-bookmark text-secondary"></i>
+                                    <span class="pl-4">Expense Management</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-bookmark text-secondary"></i>
+                                    <span class="pl-4">Card Management</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-bookmark text-gray"></i>
+                                    <span class="pl-4">Instant Statistics</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-bookmark text-gray"></i>
+                                    <span class="pl-4">Bookmark Function</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-bookmark text-gray"></i>
+                                    <span class="pl-4">Accounting System</span>
+                                </li>
+                            </ul>
+                            <button class="card_btn">Get Started</button>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+
+
+        <section class="blog">
+            <div class="w-[90%] mx-auto py-20">
+                <div class="text-center mx-auto mb-20 md:w-1/2">
+                    <h4 class="font-bold text-secondary mb-4">Innovation And Quality Improvement</h4>
+                    <h1 class="title">Latest Updates, Solutions And Company News</h1>
+                </div>
+
+
+                <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+                    <!-- Card no 1 -->
+                    <div>
+                        <div class="lg:h-[40vh] rounded-xl scale-100 overflow-hidden">
+                            <img src="./img/blog1.jpg" alt="Blog Image" class="h-full w-full object-cover cursor-pointer hover:scale-125 transition ease-in-out duration-300">
+                        </div>
+
+                        <div class="flex items-center gap-5 py-5">
+                            <p>20 Aug 2023</p>
+                            <p>1 min read</p>
+                        </div>
+
+
+                        <a href="#blog" class="text-2xl font-bold underline hover:text-secondary hover:no-underline">
+                            Four ways to cheer yourself up on blue Monday1
+                        </a>
+
+
+                        <p class="leading-relaxed my-5">On the Second edition of Serious Business, Inc. edition Jim Ledbetter and Fusion senior editor Salmon debate...</p>
+                    
+                        <a href="#blog" class="inline-block font-bold hover:text-secondary transition-all duration-300 ease-in-out">
+                            <span class="tracking-wider capitalize underline hover:no-underline">Read More</span>
+                        </a>
+                    </div>
+
+
+                    <!-- Card no 2 -->
+                    <div>
+                        <div class="lg:h-[40vh] rounded-xl scale-100 overflow-hidden">
+                            <img src="./img/blog2.jpg" alt="Blog Image" class="h-full w-full object-cover cursor-pointer hover:scale-125 transition ease-in-out duration-300">
+                        </div>
+
+                        <div class="flex items-center gap-5 py-5">
+                            <p>20 Aug 2023</p>
+                            <p>1 min read</p>
+                        </div>
+
+
+                        <a href="#blog" class="text-2xl font-bold underline hover:text-secondary hover:no-underline">
+                            How to get your team to embrace change and innovation
+                        </a>
+
+
+                        <p class="leading-relaxed my-5">On the Second edition of Serious Business, Inc. edition Jim Ledbetter and Fusion senior editor Salmon debate...</p>
+                    
+                        <a href="#blog" class="inline-block font-bold hover:text-secondary transition-all duration-300 ease-in-out">
+                            <span class="tracking-wider capitalize underline hover:no-underline">Read More</span>
+                        </a>
+                    </div>
+
+
+
+                    <!-- Card no 3 -->
+                    <div>
+                        <div class="lg:h-[40vh] rounded-xl scale-100 overflow-hidden">
+                            <img src="./img/blog3.jpg" alt="Blog Image" class="h-full w-full object-cover cursor-pointer hover:scale-125 transition ease-in-out duration-300">
+                        </div>
+
+                        <div class="flex items-center gap-5 py-5">
+                            <p>20 Aug 2023</p>
+                            <p>1 min read</p>
+                        </div>
+
+
+                        <a href="#blog" class="text-2xl font-bold underline hover:text-secondary hover:no-underline">
+                            Should Small Businesses Invest in AI? 5 Pros and Cons to Consider
+                        </a>
+
+
+                        <p class="leading-relaxed my-5">On the Second edition of Serious Business, Inc. edition Jim Ledbetter and Fusion senior editor Salmon debate...</p>
+                    
+                        <a href="#blog" class="inline-block font-bold hover:text-secondary transition-all duration-300 ease-in-out">
+                            <span class="tracking-wider capitalize underline hover:no-underline">Read More</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <section id="download-app" class="bg-primary-light">
+            <div class="w-[90%] mx-auto h-[80vh] grid place-items-center">
+                <div class="text-center md:w-2/3 m-auto">
+                    <h1 class="title">Download Now Your App And Save Your Money</h1>
+                    <p class="leading-relaxed my-5">This should be used to tell a story and let your users knows a little more about app and it's use. How can benfit them.</p>
+                    <div class="flex flex-col md:flex-row items-center justify-center gap-5 pt-10">
+                        <a href="#" class="bg-white h-16 w-44 grid place-items-center rounded-lg  hover:opacity-70">
+                            <img src="./img/g-play-dark.png" alt="google-play">
+                        </a>
+                        <a href="#" class="bg-white h-16 w-44 grid place-items-center rounded-lg  hover:opacity-70">
+                            <img src="./img/ios-store-dark.png" alt="app-store">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="contact">
+                <div class="w-[90%] mx-auto py-20">
+                    <div class="text-center mx-auto mb-20 md:w-1/2">
+                        <h4 class="font-bold text-secondary mb-4">Have A Question?</h4>
+                        <h1 class="title">Get In Touch</h1>
+                    </div>
+
+                    <form>
+                        <div class="w-full m-auto text-center md:w-2/3">
+                            <div class="text-primary-dark grid gap-6 md:grid-cols-2">
+                                <input type="text" class="bg-gray-50 border border-gray-300 text-sm rounded-lg w-full p-3 focus:outline-none focus:border-secondary" placeholder="Your Name" />
+                                <input type="email" class="bg-gray-50 border border-gray-300 text-sm rounded-lg w-full p-3 focus:outline-none focus:border-secondary" placeholder="Your Email" />
+                                <input type="text" class="bg-gray-50 border border-gray-300 text-sm rounded-lg w-full p-3 focus:outline-none focus:border-secondary" placeholder="Your Phone" />
+                                <input type="text" class="bg-gray-50 border border-gray-300 text-sm rounded-lg w-full p-3 focus:outline-none focus:border-secondary" placeholder="Your Company" />
+                            </div>
+                            <textarea rows="4" class="bg-gray-50 border text-primary-dark border-gray-300 text-sm rounded-lg w-full p-3 focus:outline-none focus:border-secondary mt-10" placeholder="Your Message"></textarea>
+                            <button class="btn mt-10">Send Message</button>
+                        </div>
+                    </form>
+        </section>
+
+        <section id="footer">
+            <div class="bg-primary relative">
+                <div class="w-[90%] mx-auto py-10">
+                    <div class="grid gap-10 md:grid-cols-3 pb-10">
+                        <div class="space-y-6">
+                            <h4 class="font-bold text-lg">About App</h4>
+                            <p class="capitalize leading-relaxed">This should be used to tell a story and inlcude any testimonials you might have about your product or service for your clients</p>
+                            <div class="flex gap-5 items-center">
+                                <p class="">Follow Us</p>
+                                <i class="fa-brands fa-facebook-f cursor-pointer hover:text-secondary"></i>
+                                <i class="fa-brands fa-twitter cursor-pointer hover:text-secondary"></i>
+                                <i class="fa-brands fa-youtube cursor-pointer hover:text-secondary"></i>
+                                <i class="fa-brands fa-instagram cursor-pointer hover:text-secondary"></i>
+                            </div>
+                        </div>
+                        <div class="flex justify-between md:justify-around">
+                            <div class="space-y-6">
+                                <h4 class="font-bold text-lg">Quick Links</h4>
+                                <ul class="space-y-3">
+                                    <li class="underline hover:no-underline cursor-pointer hover:text-secondary">Home</li>
+                                    <li class="underline hover:no-underline cursor-pointer hover:text-secondary">Features</li>
+                                    <li class="underline hover:no-underline cursor-pointer hover:text-secondary">Testimonials</li>
+                                    <li class="underline hover:no-underline cursor-pointer hover:text-secondary">Pricing</li>
+                                    <li class="underline hover:no-underline cursor-pointer hover:text-secondary">Blog</li>
+                                    <li class="underline hover:no-underline cursor-pointer hover:text-secondary">Contact</li>
+                                </ul>
+                            </div>
+                            <div class="space-y-6">
+                                <h4 class="font-bold text-lg">Help</h4>
+                                <ul class="space-y-3">
+                                    <li class="underline hover:no-underline cursor-pointer hover:text-secondary">About Us</li>
+                                    <li class="underline hover:no-underline cursor-pointer hover:text-secondary">Partners</li>
+                                    <li class="underline hover:no-underline cursor-pointer hover:text-secondary">Careers</li>
+                                    <li class="underline hover:no-underline cursor-pointer hover:text-secondary">Reveiws</li>
+                                    <li class="underline hover:no-underline cursor-pointer hover:text-secondary">Terms & Conditions</li>
+                                    <li class="underline hover:no-underline cursor-pointer hover:text-secondary">Help</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="space-y-6">
+                            <h4 class="font-bold text-lg">Newsletter</h4>
+                            <p class="capitalize leading-relaxed">Subscribe to our newsletter to stay updated with the latest news and offers.</p>
+                            <div class="flex items-center">
+                                <input type="email" class="w-3/4 bg-white p-2 lg:p-3 rounded-l-md focus:outline-none text-gray-700" placeholder="Enter Your Email"/>
+                                <button class="bg-secondary py-2 px-4 rounded-r-md lg:py-3 lg:px-5 hover:opacity-90">
+                                    <i class="fa-solid fa-chevron-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-center pt-10 border-t border-solid border-gray">
+                        <p class="text-sm text-center">&copy; 2024 LightCode. All Rights Reserved. Made With <span class="text-secondary font-bold">Muhammad Sulman</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+
+    <script src="./script.js"></script>
+</body>
+</html>

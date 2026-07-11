@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+    --color-primary : #01051e;
+    --color-primary-light : #020726;
+    --color-primary-dark : #010417;
+    --color-secondary : #ff7d3b;
+    --color-gray : #333;
+    --color-white : #fff;
+    --color-blob : #a427df;
+}
+
+.btn {
+    @apply bg-secondary px-9 py-3 rounded-md capitalize font-bold hover:opacity-80 ease-in duration-200;
+}
+
+.card_btn {
+    @apply w-full px-9 py-3 rounded-md capitalize font-bold bg-primary-dark hover:bg-secondary ease-in duration-200; 
+}
+
+.title {
+    @apply text-3xl md:text-4xl font-bold leading-snug;
+}
+
+.blob1 {
+    @apply w-80 h-80 bg-blob absolute top-0 -left-5 -z-10 opacity-30 blur-2xl overflow-hidden rounded-full;
+}
+
+.blob2 {
+    @apply w-80 h-80 bg-secondary absolute bottom-10 right-0 -z-10 opacity-30 blur-2xl overflow-hidden rounded-full;
+}
+
+
+.active-pic {
+    @apply border-2 border-solid border-secondary;
+}
+ 
+
+.user-text {
+    display:none;
+}
+
+.user-text.active-text {
+    display:block;
+    animation: moveup 1s linear;
+}
+
+.user-pic {
+    transition: all 0.2s ease;
+}
+
+@keyframes moveup {
+    0% {
+        margin-top: 40px;
+        opacity: 0;
+    }
+    50% {
+        margin-top: 20px;
+        opacity: 0.1;
+    }
+    100% {
+        margin-top: 0px;
+        opacity: 1;
+    }
+}
+
+.card {
+    perspective: 1000px;
+}
+
+.front, .back {
+    backface-visibility: hidden;
+    transition: all 0.4s ease;
+}
+
+.front {
+    overflow: hidden;
+}
+
+.rotate-y-180 {
+    transform: rotateY(180deg);
+}
+
+.-rotate-y-180 {
+    transform: rotateY(-180deg);
+}

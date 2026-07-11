@@ -1,0 +1,744 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agency Website</title>
+    <link rel="stylesheet" href="./src/output.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="bg-bg-secondary">
+      <nav
+        class="flex justify-between items-center py-10 text-[#18191F] w-[90%] mx-auto"
+      >
+        <div>
+          <a href="#home" class="flex font-semibold items-center text-[#263238] text-4xl"
+                 ><img src="./assets/logo.svg" class="h-8 lg:h-7 xl:h-8" alt="logo"
+              />Nexcent
+          </a>
+        </div>
+        <div>
+          <ul class="hidden lg:flex lg:space-x-5 text-xl xl:space-x-8">
+            <li>
+              <a
+                href="#"
+                class="h-link font-inter hover:text-primary transition-all duration-200"
+                >Home</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                class="h-link font-inter hover:text-primary transition-all duration-200"
+                >Service</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                class="h-link font-inter hover:text-primary transition-all duration-200"
+                >Feature</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                class="h-link font-inter hover:text-primary transition-all duration-200"
+                >Producut</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                class="h-link font-inter hover:text-primary transition-all duration-200"
+                >Testimonial</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                class="h-link font-inter hover:text-primary transition-all duration-200"
+                >FAQ</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <div class="hidden lg:flex">
+          <button
+            class="text-primary lg:px-5 lg:text-lg px-6 py-2 cursor-pointer xl:text-xl"
+          >
+            Login
+          </button>
+          <button
+            class="bg-primary text-white lg:px-5 lg:text-lg px-6 py-2 xl:text-xl rounded-md cursor-pointer"
+          >
+            Sign up
+          </button>
+        </div>
+
+        <!-- Hamburger -->
+        <div id="hamburger" class="lg:hidden cursor-pointer text-2xl z-50">
+          <i class="fa-solid fa-bars" style="color: black"></i>
+        </div>
+
+        <div id="menu" class="hidden bg-primary h-screen absolute inset-0">
+          <ul
+            class="flex flex-col h-full items-center justify-center space-y-7 text-lg"
+          >
+            <li><a href="#" class="h-link font-inter">Home</a></li>
+            <li><a href="#" class="h-link font-inter">Service</a></li>
+            <li><a href="#" class="h-link font-inter">Feature</a></li>
+            <li><a href="#" class="h-link font-inter">Producut</a></li>
+            <li><a href="#" class="h-link font-inter">Testimonial</a></li>
+            <li><a href="#" class="h-link font-inter">FAQ</a></li>
+
+            <div class="flex flex-col space-y-2 mt-10 w-full">
+              <button
+                class="text-[#18191F] lg:px-5 lg:text-lg px-6 py-2 cursor-pointer xl:text-xl rounded-md border border-white mx-5"
+              >
+                Login
+              </button>
+              <button
+                class="text-primary lg:px-5 lg:text-lg px-6 py-2 xl:text-xl rounded-md cursor-pointer bg-white mx-5"
+              >
+                Sign up
+              </button>
+            </div>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section
+        id="main-section"
+        class="min-h-[calc(100vh-120px)] flex items-center bg-bg-secondary"
+      >
+        <div class="w-[90%] mx-auto">
+          <div class="md:flex items-center">
+            <div class="text-center mb-10 md:text-left md:w-1/2">
+              <h1
+                class="text-[#4D4D4D] leading-13 text-5xl max-sm:leading-10 max-sm:text-4xl pb-3 font-semibold"
+              >
+                Lessons and insights <br />
+                <span class="text-primary">from 8 years</span>
+              </h1>
+              <p class="text-[#717171] leading-relaxed pb-5">
+                Where to grow your business as a photographer: site or social
+                media?
+              </p>
+              <button
+                class="bg-primary text-white lg:px-5 lg:text-lg px-6 py-2 xl:text-xl rounded-md cursor-pointer"
+              >
+                Register
+              </button>
+            </div>
+            <div class="md:w-1/2 flex items-center justify-center">
+              <img
+                src="./assets/Illustration (1).png"
+                class="w-[400px] max-sm:w-[250px]"
+                alt="hero-image"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="clients">
+        <div class="w-[90%] mx-auto py-10">
+          <div class="text-center">
+            <h1
+              class="text-[#4D4D4D] text-4xl pb-3 max-sm:text-3xl font-semibold"
+            >
+              Our Clients
+            </h1>
+            <p class="text-[#717171] leading-relaxed pb-5">
+              We have been working with some Fortune 500+ clients
+            </p>
+          </div>
+
+          <div class="flex justify-between mt-5">
+            <img
+              src="./assets/Logo (1).svg"
+              class="w-[80px] max-sm:w-[50px]"
+              alt="client1"
+            />
+            <img
+              src="./assets/Logo (2).svg"
+              class="w-[80px] max-sm:w-[50px]"
+              alt="client2"
+            />
+            <img
+              src="./assets/Logo (3).svg"
+              class="w-[80px] max-sm:w-[50px]"
+              alt="client3"
+            />
+            <img
+              src="./assets/Logo 4.svg"
+              class="w-[80px] max-sm:w-[50px]"
+              alt="client4"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section id="community">
+        <div class="w-[90%] mx-auto py-10">
+          <div class="text-center">
+            <h1
+              class="text-[#4D4D4D] text-4xl pb-3 max-sm:text-3xl font-semibold"
+            >
+              Manage your entire community <br />
+              in a single system
+            </h1>
+            <p class="text-[#717171] leading-relaxed pb-5">
+              Who is Nextcent suitable for?
+            </p>
+          </div>
+
+          <div
+            class="grid place-items-center gap-3 md:grid-cols-2 lg:grid-cols-3 mt-8"
+          >
+            <!-- Card1 -->
+            <div class="text-center py-2 px-16">
+              <div
+                class="size-18 bg-green-shade mx-auto mb-1 rounded-br-3xl rounded-tl-xl rounded-bl-lg rounded-tr-lg"
+              >
+                <img
+                  src="./assets/Icon.png"
+                  class="relative bottom-3 right-3"
+                  alt="icon1"
+                />
+              </div>
+              <h1
+                class="text-[#4D4D4D] text-3xl pb-3 font-semibold max-sm:text-3xl"
+              >
+                Memberships Organization
+              </h1>
+              <p class="text-[#717171] leading-relaxed pb-5">
+                Our membership management software provides full automation of
+                membership renewals and payments
+              </p>
+            </div>
+            <!-- Card2 -->
+            <div class="text-center py-2 px-16">
+              <div
+                class="size-18 bg-green-shade mx-auto mb-1 rounded-br-3xl rounded-tl-xl rounded-bl-lg rounded-tr-lg"
+              >
+                <img
+                  src="./assets/Icon (1).png"
+                  class="relative bottom-3 right-3"
+                  alt="icon1"
+                />
+              </div>
+              <h1
+                class="text-[#4D4D4D] text-3xl pb-3 font-semibold max-sm:text-3xl"
+              >
+                National Associations
+              </h1>
+              <p class="text-[#717171] leading-relaxed pb-5">
+                Our membership management software provides full automation of
+                membership renewals and payments
+              </p>
+            </div>
+            <!-- Card3 -->
+            <div class="text-center py-2 px-16">
+              <div
+                class="size-18 bg-green-shade mx-auto mb-1 rounded-br-3xl rounded-tl-xl rounded-bl-lg rounded-tr-lg"
+              >
+                <img
+                  src="./assets/Icon (2).png"
+                  class="relative bottom-3 right-3"
+                  alt="icon1"
+                />
+              </div>
+              <h1
+                class="text-[#4D4D4D] text-3xl pb-3 font-semibold max-sm:text-3xl"
+              >
+                Clubs And <br />
+                Groups
+              </h1>
+              <p class="text-[#717171] leading-relaxed pb-5">
+                Our membership management software provides full automation of
+                membership renewals and payments
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="rafiki">
+        <div class="w-[90%] mx-auto py-10">
+          <div class="md:flex items-center">
+            <div class="md:w-1/2 mb-10">
+              <img
+                src="./assets/rafiki.png"
+                alt="rafiki"
+                class="w-[400px] max-sm:w-[300px] mx-auto"
+              />
+            </div>
+            <div class="md:w-1/2">
+              <h1
+                class="text-[#4D4D4D] text-4xl pb-3 max-sm:text-3xl font-semibold"
+              >
+                The unseen of spending three years at Pixelgrade
+              </h1>
+              <p class="text-[#717171] leading-relaxed pb-5">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit
+                amet justo ipsum. Sed accumsan quam vitae est varius fringilla.
+                Pellentesque placerat vestibulum lorem sed porta. Nullam mattis
+                tristique iaculis. Nullam pulvinar sit amet risus pretium
+                auctor. Etiam quis massa pulvinar, aliquam quam vitae, tempus
+                sem. Donec elementum pulvinar odio.
+              </p>
+              <button
+                class="bg-primary text-white lg:px-5 lg:text-lg px-6 py-2 xl:text-xl rounded-md cursor-pointer"
+              >
+                Learn More
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="achievements" class="bg-bg-secondary">
+        <div class="w-[90%] mx-auto py-20">
+          <div class="md:flex md:items-center sm:space-y-6">
+            <div class="md:w-1/2 max-sm:text-center">
+              <h1
+                class="text-[#4D4D4D] leading-10 max-sm:leading-9 text-4xl max-sm:text-3xl pb-3 font-semibold"
+              >
+                Helping a local<br />
+                <span class="text-primary">business reinvent itself</span>
+              </h1>
+              <p class="text-[#717171] leading-relaxed max-sm:pb-10">
+                We reached here with our hard work and dedication
+              </p>
+            </div>
+            <div class="md:w-1/2">
+              <div
+                class="flex flex-wrap max-sm:items-center max-sm:flex-col max-sm:gap-y-5 gap-y-5"
+              >
+                <!-- Icon-1  -->
+                <div class="flex w-1/2">
+                  <div class="flex items-center">
+                    <img src="./assets/icon-2.png" alt="icon2" />
+                  </div>
+                  <div>
+                    <h1
+                      class="text-[#4D4D4D] text-4xl max-sm:text-3xl font-semibold"
+                    >
+                      2,245,341
+                    </h1>
+                    <p class="text-[#717171] leading-relaxed">Members</p>
+                  </div>
+                </div>
+
+                <!-- Icon-2 -->
+                <div class="flex w-1/2">
+                  <div class="flex items-center">
+                    <img src="./assets/icon-1.png" alt="icon2" />
+                  </div>
+                  <div>
+                    <h1
+                      class="text-[#4D4D4D] text-4xl max-sm:text-3xl font-semibold"
+                    >
+                      46,328
+                    </h1>
+                    <p class="text-[#717171] leading-relaxed">Clubs</p>
+                  </div>
+                </div>
+
+                <!-- Icon-3 -->
+                <div class="flex w-1/2 space-x-2">
+                  <div class="flex items-center">
+                    <img src="./assets/icon-4.png" alt="icon2" />
+                  </div>
+                  <div>
+                    <h1
+                      class="text-[#4D4D4D] text-4xl max-sm:text-3xl font-semibold"
+                    >
+                      828,867
+                    </h1>
+                    <p class="text-[#717171] leading-relaxed">Event Bookings</p>
+                  </div>
+                </div>
+
+                <!-- Icon-4 -->
+                <div class="flex w-1/2 space-x-2">
+                  <div class="flex items-center">
+                    <img src="./assets/icon-3.png" alt="icon2" />
+                  </div>
+                  <div>
+                    <h1
+                      class="text-[#4D4D4D] text-4xl max-sm:text-3xl font-semibold"
+                    >
+                      1,926,436
+                    </h1>
+                    <p class="text-[#717171] leading-relaxed">Payment</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="pana">
+        <div class="w-[90%] mx-auto py-10">
+          <div class="md:flex items-center">
+            <div class="md:w-1/2 mb-10">
+              <img
+                src="./assets/pana.png"
+                alt="rafiki"
+                class="w-[400px] max-sm:w-[300px] mx-auto"
+              />
+            </div>
+            <div class="md:w-1/2">
+              <h1
+                class="text-[#4D4D4D] text-4xl pb-3 max-sm:text-3xl font-semibold"
+              >
+                How to design your site footer like we did
+              </h1>
+              <p class="text-[#717171] leading-relaxed pb-5">
+                Donec a eros justo. Fusce egestas tristique ultrices. Nam
+                tempor, augue nec tincidunt molestie, massa nunc varius arcu, at
+                scelerisque elit erat a magna. Donec quis erat at libero
+                ultrices mollis. In hac habitasse platea dictumst. Vivamus
+                vehicula leo dui, at porta nisi facilisis finibus. In euismod
+                augue vitae nisi ultricies, non aliquet urna tincidunt. Integer
+                in nisi eget nulla commodo faucibus efficitur quis massa.
+                Praesent felis est, finibus et nisi ac, hendrerit venenatis
+                libero. Donec consectetur faucibus ipsum id gravida.
+              </p>
+              <button
+                class="bg-primary text-white lg:px-5 lg:text-lg px-6 py-2 xl:text-xl rounded-md cursor-pointer"
+              >
+                Learn More
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="customers" class="bg-bg-secondary">
+        <div class="w-[90%] mx-auto py-20">
+          <div
+            class="flex md:flex-row max-sm:flex-col md:gap-x-10 max-sm:gap-y-10 sm:gap-y-8 sm:flex-col"
+          >
+            <div class="md:w-[40%]">
+              <img
+                src="./assets/image 9.svg"
+                alt="image"
+                class="m-auto w-[300px]"
+              />
+            </div>
+            <div class="md:w-[60%]">
+              <p class="text-[#717171] leading-relaxed pb-3">
+                Donec a eros justo. Fusce egestas tristique ultrices. Nam
+                tempor, augue nec tincidunt molestie, massa nunc varius arcu, at
+                scelerisque elit erat a magna. Donec quis erat at libero
+                ultrices mollis. In hac habitasse platea dictumst. Vivamus
+                vehicula leo dui, at porta nisi facilisis finibus. In euismod
+                augue vitae nisi ultricies, non aliquet urna tincidunt. Integer
+                in nisi eget nulla commodo faucibus efficitur quis massa.
+                Praesent felis est, finibus et nisi ac, hendrerit venenatis
+                libero. Donec consectetur faucibus ipsum id gravida.
+              </p>
+              <h1
+                class="text-[#4D4D4D] leading-10 max-sm:leading-9 text-xl pb-3 font-semibold"
+              >
+                <span class="text-primary">Tim Smith</span>
+              </h1>
+              <p class="text-[#89939E] leading-relaxed pb-3">
+                British Dragon Boat Racing Association
+              </p>
+              <div
+                class="flex md:flex-col md:gap-y-5 lg:flex-row max-sm:flex-col max-sm:gap-y-5 max-sm:items-center"
+              >
+                <div
+                  class="flex md:gap-x-15 max-sm:gap-x-10 sm:gap-x-8 mt-1 sm:h-10"
+                >
+                  <img
+                    src="./assets/Logo (1).svg"
+                    class="w-[50px] max-sm:h-10 sm:h-10"
+                    alt="client1"
+                  />
+                  <img
+                    src="./assets/Logo (2).svg"
+                    class="w-[50px] max-sm:h-10 sm:h-10"
+                    alt="client2"
+                  />
+                  <img
+                    src="./assets/Logo (3).svg"
+                    class="w-[50px] max-sm:h-10 sm:h-10"
+                    alt="client3"
+                  />
+                  <img
+                    src="./assets/Logo 4.svg"
+                    class="w-[50px] max-sm:h-10"
+                    alt="client4"
+                  />
+                </div>
+                <div class="flex sm:ml-8 md:ml-0 lg:ml-8 max-sm:ml-6">
+                  <h1
+                    class="text-[#4D4D4D] leading-10 max-sm:leading-9 text-xl font-semibold"
+                  >
+                    <span class="text-primary">Meet All Customers</span>
+                  </h1>
+                  <img
+                    src="./assets/Right.svg"
+                    alt="right-arrow"
+                    class="md:mt-1 w-10"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="community-updates">
+        <div class="w-[90%] mx-auto py-20 mb-20">
+           <div class="text-center">
+            <h1
+              class="text-[#4D4D4D] text-4xl pb-3 max-sm:text-3xl font-semibold"
+            >
+              Caring is the new marketing
+            </h1>
+            <p class="text-[#717171] leading-relaxed pb-5 lg:mx-72">
+              The Nexcent blog is the best place to read about the latest membership insights, trends and more. See who's joining the community, read about how our community are increasing their membership income and lot's more.​
+            </p>
+          </div>
+
+
+          <!-- Cards -->
+          <div class="grid place-items-center gap-3 md:grid-cols-2 max-sm:gap-y-26 sm:gap-y-26 md:gap-y-32 lg:grid-cols-3 mt-8">
+            <!-- Card 1 -->
+              <div class="relative">
+                  <div><img src="./assets/image 18.png" alt="image18" class="w-full"></div>
+                  <div class="bg-bg-secondary w-[90%] absolute top-44 left-1/2 -translate-x-1/2 rounded-md p-4 shadow-lg">
+                      <p class="text-[#717171] text-center text-xl font-medium leading-relaxed pb-5">
+                        Creating Streamlined Safeguarding Processes with OneRen
+                      </p>
+                      <div class="flex justify-center">
+                        <h1
+                          class="text-[#4D4D4D] leading-10 max-sm:leading-9 text-xl font-semibold"
+                        >
+                          <span class="text-primary">Read More</span>
+                        </h1>
+                        <img
+                          src="./assets/Right.svg"
+                          alt="right-arrow"
+                          class="md:mt-1 w-10"
+                        />
+                      </div>
+                  </div>
+              </div>            
+    
+
+              <!-- Card 2 -->
+                <div class="relative">
+                  <div><img src="./assets/image 19.png" alt="image18" class="w-full"></div>
+                  <div class="bg-bg-secondary w-[90%] absolute top-44 shadow-lg left-1/2 -translate-x-1/2 rounded-md p-4">
+                      <p class="text-[#717171] text-center text-xl font-medium leading-relaxed pb-5">
+                        What are your safeguarding responsibilities and how can you manage them?
+                      </p>
+                      <div class="flex justify-center">
+                        <h1
+                          class="text-[#4D4D4D] leading-10 max-sm:leading-9 text-xl font-semibold"
+                        >
+                          <span class="text-primary">Read More</span>
+                        </h1>
+                        <img
+                          src="./assets/Right.svg"
+                          alt="right-arrow"
+                          class="md:mt-1 w-10"
+                        />
+                      </div>
+                  </div>
+              </div>      
+
+
+              <!-- Card 3 -->
+              <div class="relative">
+                  <div><img src="./assets/image 20.png" alt="image18" class="w-full"></div>
+                  <div class="bg-bg-secondary w-[90%] absolute shadow-lg top-44 left-1/2 -translate-x-1/2 rounded-md p-4">
+                      <p class="text-[#717171] text-center text-xl font-medium leading-relaxed pb-5">
+                        Revamping the Membership Model with safeguarding Triathlon Australia
+                      </p>
+                      <div class="flex justify-center">
+                        <h1
+                          class="text-[#4D4D4D] leading-10 max-sm:leading-9 text-xl font-semibold"
+                        >
+                          <span class="text-primary">Read More</span>
+                        </h1>
+                        <img
+                          src="./assets/Right.svg"
+                          alt="right-arrow"
+                          class="md:mt-1 w-10"
+                        />
+                      </div>
+                  </div>
+              </div>      
+          </div>
+       </div>
+      </section>
+
+
+      <section id="last" class="bg-bg-secondary">
+        <div class="mx-auto w-[90%] text-center py-20">
+              <h1
+                class="text-[#4D4D4D] text-5xl pb-3 font-semibold max-sm:text-3xl max-sm:mx-12 max-sm:mb-5 lg:mx-80 lg:leading-13 lg:mb-6"
+              >
+                Pellentesque suscipit fringilla libero eu.
+              </h1>
+              <button
+                class="bg-primary text-white lg:px-5 lg:text-lg px-6 py-2 rounded-md cursor-pointer"
+              >
+                Get a Demo
+              </button>
+        </div>
+      </section>
+    </main>
+
+
+    <footer class="bg-[#263238]">
+      <div class="mx-auto w-[90%] py-10">
+          <div class="grid gap-10 md:grid-cols-3">
+
+            <!-- First Column -->
+            <div class="space-y-6 text-white">
+              <a href="#home" class="flex items-center text-4xl"
+                 ><img src="./assets/Icon.svg" class="h-8 lg:h-7 xl:h-8" alt="logo"
+              />Nexcent
+              </a>
+              <div>
+                <p class="capitalize leading-relaxed">Copyright © 2020 Nexcent ltd.</p>
+                <p class="capitalize leading-relaxed">All rights reserved</p>
+              </div>
+              <div class="flex gap-5 items-center">
+                <span class="p-2 cursor-pointer bg-gray-700 rounded-full"><img src="./assets/Path.svg" alt=""></span>
+                <span class="p-2 cursor-pointer bg-gray-700 rounded-full"><img src="./assets/Path.svg" alt=""></span>
+                <span class="p-2 cursor-pointer bg-gray-700 rounded-full"><img src="./assets/Path.svg" alt=""></span>
+                <span class="p-2 cursor-pointer bg-gray-700 rounded-full"><img src="./assets/Path.svg" alt=""></span>
+              </div>
+            </div>
+          
+            <!-- Second Column -->
+            <div class="flex justify-between"> 
+              <div class="space-y-6 text-white">
+                <h4 class="font-bold text-lg">Quick Links</h4>
+                <ul class="space-y-2">
+                  <li>
+                      <a
+                        href="#"
+                        class="h-link text-sm font-inter hover:text-primary transition-all duration-200"
+                        >About Us</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="#"
+                        class="h-link text-sm font-inter hover:text-primary transition-all duration-200"
+                        >Blog</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="#"
+                        class="h-link text-sm font-inter hover:text-primary transition-all duration-200"
+                        >Contact Us</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="#"
+                        class="h-link text-sm font-inter hover:text-primary transition-all duration-200"
+                        >Pricing</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="#"
+                        class="h-link text-sm font-inter hover:text-primary transition-all duration-200"
+                        >Testimonials</a
+                      >
+                    </li>
+                </ul>
+              </div>
+
+              <div class="space-y-6 text-white">
+                <h4 class="font-bold text-lg">Support</h4>
+                <ul class="space-y-2">
+                  <li>
+                      <a
+                        href="#"
+                        class="h-link text-sm font-inter hover:text-primary transition-all duration-200"
+                        >Help Center</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="#"
+                        class="h-link text-sm font-inter hover:text-primary transition-all duration-200"
+                        >Terms of Service</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="#"
+                        class="h-link text-sm font-inter hover:text-primary transition-all duration-200"
+                        >Legal</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="#"
+                        class="h-link text-sm font-inter hover:text-primary transition-all duration-200"
+                        >Privacy Policy</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="#"
+                        class="h-link text-sm font-inter hover:text-primary transition-all duration-200"
+                        >Status</a
+                      >
+                    </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Third Column -->
+              <div class="flex lg:justify-center sm:justify-start max-sm:justify-start text-white">
+                <div class="space-y-6">
+                  <h4 class="font-bold text-lg">Stay up to date</h4>
+                  <div class="relative">
+                    <input type="email" class="lg:w-[300px] md:w-[200px] bg-gray-700 rounded-r-md text-white p-2 lg:p-3 rounded-l-md focus:outline-none text-gray-700" placeholder="Enter Your Email"/>
+                    <span class="absolute cursor-pointer top-2 right-2"><img src="./assets/Vector.svg" class="w-6" alt="vector"/></span>
+                  </div>
+                </div>
+              </div>
+
+
+            </div>
+      </div>
+    </footer>
+
+
+    <script src="./script.js"></script>
+  </body>
+</html>
