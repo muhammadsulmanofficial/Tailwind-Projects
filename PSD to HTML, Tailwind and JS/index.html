@@ -1,11 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Banking Website</title>
     <link rel="stylesheet" href="./src/output.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Toastify CSS and JS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
 </head>
 <body class="bg-primary text-white tracking-wider">
     <header class="sticky top-0 z-50">
@@ -160,7 +164,7 @@
             </div>
         </section>
     
-        <section id="testmonial">
+        <section id="testimonial">
             <div class="w-[90%] mx-auto py-20">
                 <div class="text-center mx-auto mb-20 md:w-1/2">
                     <h4 class="font-bold text-secondary mb-4">User Review</h4>
@@ -479,7 +483,7 @@
         
 
 
-        <section class="blog">
+        <section id="blog" class="blog">
             <div class="w-[90%] mx-auto py-20">
                 <div class="text-center mx-auto mb-20 md:w-1/2">
                     <h4 class="font-bold text-secondary mb-4">Innovation And Quality Improvement</h4>
@@ -593,16 +597,17 @@
                         <h1 class="title">Get In Touch</h1>
                     </div>
 
-                    <form>
+                    <form id="form">
                         <div class="w-full m-auto text-center md:w-2/3">
                             <div class="text-primary-dark grid gap-6 md:grid-cols-2">
-                                <input type="text" class="bg-gray-50 border border-gray-300 text-sm rounded-lg w-full p-3 focus:outline-none focus:border-secondary" placeholder="Your Name" />
-                                <input type="email" class="bg-gray-50 border border-gray-300 text-sm rounded-lg w-full p-3 focus:outline-none focus:border-secondary" placeholder="Your Email" />
-                                <input type="text" class="bg-gray-50 border border-gray-300 text-sm rounded-lg w-full p-3 focus:outline-none focus:border-secondary" placeholder="Your Phone" />
-                                <input type="text" class="bg-gray-50 border border-gray-300 text-sm rounded-lg w-full p-3 focus:outline-none focus:border-secondary" placeholder="Your Company" />
+                                <input type="hidden" name="access_key" required value="077865cc-f916-42d3-ad6c-da4f776a7609">
+                                <input type="text" name="name" required class="bg-gray-50 border border-gray-300 text-sm rounded-lg w-full p-3 focus:outline-none focus:border-secondary" placeholder="Your Name" />
+                                <input type="email" name="email" required class="bg-gray-50 border border-gray-300 text-sm rounded-lg w-full p-3 focus:outline-none focus:border-secondary" placeholder="Your Email" />
+                                <input type="text" name="phone" required class="bg-gray-50 border border-gray-300 text-sm rounded-lg w-full p-3 focus:outline-none focus:border-secondary" placeholder="Your Phone" />
+                                <input type="text" name="company" class="bg-gray-50 border border-gray-300 text-sm rounded-lg w-full p-3 focus:outline-none focus:border-secondary" placeholder="Your Company" />
                             </div>
-                            <textarea rows="4" class="bg-gray-50 border text-primary-dark border-gray-300 text-sm rounded-lg w-full p-3 focus:outline-none focus:border-secondary mt-10" placeholder="Your Message"></textarea>
-                            <button class="btn mt-10">Send Message</button>
+                            <textarea rows="4" name="message" required class="bg-gray-50 border text-primary-dark border-gray-300 text-sm rounded-lg w-full p-3 focus:outline-none focus:border-secondary mt-10" placeholder="Your Message"></textarea>
+                            <button type="submit" class="btn mt-10">Send Message</button>
                         </div>
                     </form>
         </section>
