@@ -1,14 +1,9 @@
 # Nexcent Landing Page
 
+🌐 **Live Demo:** [https://nexcent-pi.vercel.app](https://nexcent-pi.vercel.app/)
+
 <p align="center">
   <img src="./project-screenshot.png" alt="Nexcent Landing Page Preview" width="900"/>
-</p>
-
-<p align="center">
-
-🌐 <strong>Live Demo:</strong>
-<a href="nexcent-pi.vercel.app">View Website</a>
-
 </p>
 
 

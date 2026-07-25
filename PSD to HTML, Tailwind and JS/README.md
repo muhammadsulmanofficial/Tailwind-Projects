@@ -1,14 +1,9 @@
 # 💳 LightCode - Finance Landing Page
 
+🌐 **Live Demo:** [https://lightcode-one.vercel.app](https://lightcode-one.vercel.app)
+
 <p align="center">
   <img src="./project-screenshot.png" alt="LightCode Finance Landing Page Preview" width="900"/>
-</p>
-
-<p align="center">
-
-🌐 <strong>Live Demo:</strong>
-<a href="lightcode-one.vercel.app">View Website</a>
-
 </p>
 
 
