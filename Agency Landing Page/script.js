@@ -1,6 +1,8 @@
 const hambuger = document.getElementById("hamburger");
 const menu = document.getElementById("menu");
-const hLink = document.querySelectorAll(".h-link");
+
+const hLink = document.querySelectorAll("#menu a");
+
 
 const faSolid = document.querySelector(".fa-solid");
 
